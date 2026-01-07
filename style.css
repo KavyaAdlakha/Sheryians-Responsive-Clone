@@ -1,0 +1,121 @@
+:root {
+  --grey: #212121;
+  --green: #009660;
+  --white: #e9e9e9;
+  --black: #0c0c0c;
+}
+
+@font-face {
+  font-family: neue;
+  src: url(./NeueMachina-Regular_DQCmjH1st.ttf);
+}
+:root {
+  --grey: #212121;
+  --green: #009660;
+  --white: #e9e9e9;
+  --black: #0c0c0c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: var(--white);
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: var(--black);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 70px;
+  position: fixed;
+  width: 100%;
+}
+nav .nav1 {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+nav .nav1 img {
+  height: 45px;
+}
+nav .nav1 h4 {
+  font-family: monospace;
+  font-size: 17px;
+  line-height: 1.3;
+  font-weight: 100;
+  font-family: neue;
+}
+nav .nav2 {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+nav .nav2 img {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+}
+nav .nav2 h4 {
+  font-size: 16px;
+  font-weight: 100;
+  font-family: neue;
+}
+nav .nav2 h4 i {
+  font-size: 20px;
+}
+nav .nav3 {
+  display: none;
+  align-items: center;
+  gap: 30px;
+}
+nav .nav3 img {
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+}
+nav .nav3 h4 {
+  font-size: 18px;
+  font-weight: 100;
+  font-family: neue;
+}
+nav .nav3 h4 i {
+  font-size: 20px;
+}
+@media (max-width: 600px) {
+  nav {
+    padding: 13px 20px;
+  }
+  nav .nav1 img {
+    height: 30px;
+  }
+  nav .nav1 h4 {
+    font-size: 12px;
+  }
+  nav .nav2 {
+    display: none;
+  }
+  nav .nav3 {
+    display: flex;
+  }
+}
+
+main {
+  padding-top: 100px;
+}
+
+.section1 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 0 70px;
+}/*# sourceMappingURL=style.css.map */
