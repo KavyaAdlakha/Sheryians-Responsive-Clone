@@ -10,6 +10,8 @@
     padding: 15px 70px;
     position: fixed;
     width: 100%;
+    background: rgba(11, 11, 11, 0.501);
+    backdrop-filter: blur(10px);
 
     .nav1{
         display: flex;
@@ -75,7 +77,7 @@
 }
 
 @mixin nav-style-res-600(){
-    @media (max-width:600px) {
+    @media (max-width:700px) {
         padding: 13px 20px;
 
         .nav1{
